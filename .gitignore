@@ -1,0 +1,26 @@
+# Private keys and sensitive data
+*.key
+*.pem
+.env
+.env.local
+
+# Mint results
+mint_results.json
+results_*.json
+
+# Wallet files
+wallets/
+private_keys.txt
+
+# Python
+__pycache__/
+*.py[cod]
+venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
